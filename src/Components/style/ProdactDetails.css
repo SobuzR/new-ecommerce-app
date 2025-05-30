@@ -1,0 +1,149 @@
+/* ProdactDetails.css */
+
+.ProdactDetails_cart_body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 70px);
+    /* Adjust based on your fixed navbar height */
+    padding: 20px;
+    background-color: #f8f8f8;
+    /* Light background for the page */
+    font-family: Arial, sans-serif;
+    margin-top: 50px;
+}
+
+.ProdactDetails_cart {
+    background-color: #92abb9;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    max-width: 900px;
+    /* Max width for the content card */
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    /* Space between sections */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ProdactDetails_cart:hover {
+    transform: translateY(-5px);
+    /* Subtle lift on hover */
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.image_crat {
+    display: flex;
+    flex-wrap: wrap;
+    /* Allow images to wrap on smaller screens */
+    gap: 15px;
+    /* Space between images */
+    justify-content: center;
+    /* Center images if not enough to fill row */
+    margin-bottom: 20px;
+}
+
+.crat_details_img {
+    width: 100%;
+    /* Default to full width for small screens */
+    max-width: 280px;
+    /* Max width for each image */
+    height: 250px;
+    /* Fixed height for consistency */
+    object-fit: cover;
+    /* Cover the area, cropping if necessary */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+    background-color: #8d8787;
+}
+
+.crat_details_img:hover {
+    transform: scale(1.03);
+    /* Slightly enlarge image on hover */
+}
+
+/* Responsive adjustments for images */
+@media (min-width: 768px) {
+    .image_crat {
+        flex-wrap: nowrap;
+        /* Keep images in a single row on larger screens */
+        justify-content: space-around;
+    }
+
+    .crat_details_img {
+        flex-basis: calc(33.333% - 10px);
+        /* Roughly 3 images per row */
+    }
+}
+
+
+/* Text Styling */
+.ProdactDetails_cart h1,
+.ProdactDetails_cart h3,
+.ProdactDetails_cart p {
+    margin: 0;
+    /* Reset default margins */
+    padding-bottom: 10px;
+    /* Add space below each text element */
+    border-bottom: 1px solid #eee;
+    /* Subtle separator */
+}
+
+.ProdactDetails_cart h1 {
+    font-size: 2.2em;
+    color: #333;
+    text-align: center;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ddd;
+    /* Stronger separator for main title */
+    padding-bottom: 15px;
+}
+
+.ProdactDetails_cart h3 {
+    font-size: 1.6em;
+    color: #444;
+}
+
+.ProdactDetails_cart p {
+    font-size: 1.1em;
+    color: #555;
+    line-height: 1.7;
+}
+
+.ProdactDetails_cart span {
+    font-weight: bold;
+    color: #222;
+    /* Slightly darker color for labels */
+    margin-right: 8px;
+}
+
+/* Specific adjustments for the last text element */
+.ProdactDetails_cart p:last-of-type {
+    border-bottom: none;
+    /* No border for the last paragraph */
+    padding-bottom: 0;
+}
+
+/* Add a "Add to Cart" button style placeholder if you intend to add one */
+.add-to-cart-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 15px 25px;
+    font-size: 1.2em;
+    cursor: pointer;
+    margin-top: 20px;
+    align-self: center;
+    text-decoration: none;
+    /* Center the button */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.add-to-cart-button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}

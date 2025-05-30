@@ -1,0 +1,83 @@
+.user-profile-container {
+    font-family: sans-serif;
+    line-height: 1.6;
+    margin: 20px;
+    margin-top: 125px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.user-profile-header {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.user-profile-header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.user-profile-content section {
+    margin-bottom: 30px;
+    padding: 15px;
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-radius: 6px;
+}
+
+.user-profile-content h2 {
+    color: #555;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.user-profile-content .info-item {
+    margin-bottom: 10px;
+}
+
+.user-profile-content .info-item strong {
+    font-weight: bold;
+    color: #333;
+    margin-right: 10px;
+}
+
+.user-profile-content ul {
+    padding-left: 20px;
+    list-style: none;
+}
+
+.user-profile-content li {
+    margin-bottom: 8px;
+}
+
+.user-profile-content a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.user-profile-content a:hover {
+    text-decoration: underline;
+}
+
+.user-profile-footer {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 1px solid #eee;
+    color: #777;
+    font-size: 0.9em;
+}
+
+.no_usar {
+    margin-top: 74px;
+    text-align: center;
+    width: 80%;
+    margin: auto auto;
+    padding: 5rem 0;
+    font-size: 3rem;
+    color: rgba(12, 6, 6, 0.815);
+    box-shadow: 2px 2px 2px 4px rgb(153, 32, 32);
+}

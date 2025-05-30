@@ -1,0 +1,80 @@
+.add-to-cart-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: darkslategray;
+    padding: 20px;
+    margin: 5px 0;
+}
+
+
+
+.cart-item {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.cart-img {
+    width: 100px;
+    height: auto;
+    padding: 5px;
+    border: 1px solid black;
+}
+
+.cart-controls {
+    display: flex;
+    gap: 5px;
+    margin-left: 5rem;
+}
+
+.cart-controls button {
+    padding: 5px 10px;
+    background-color: slategrey;
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+    transition: 0.5s ease;
+
+}
+
+.cart-controls button:hover {
+    background-color: wheat;
+    cursor: pointer;
+
+}
+
+.cart-controls h6 {
+    padding: 5px 10px;
+    font-size: 1rem;
+    color: rgb(48, 243, 90);
+
+}
+
+.total-price {
+    margin-left: 10rem;
+
+}
+
+.delete-button {
+    margin-left: 10rem;
+    color: red;
+    font-size: 1.5rem;
+    margin-right: 2rem;
+    cursor: pointer;
+}
+
+.total-price {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.No_Product {
+    text-align: center;
+    margin: auto;
+    font-size: 1.5rem;
+    color: rgb(230, 33, 33);
+}
