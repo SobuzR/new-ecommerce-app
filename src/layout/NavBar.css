@@ -191,8 +191,25 @@
 
 }
 
+@media screen and (min-width: 794px) {
+    .nav_manu {
+        display: flex;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+        padding-left: 25px;
+        margin-left: 50px;
+    }
 
+    .nav_searchBar {
+        margin-left: 40px;
+    }
 
+    .input {
+        width: 100px;
+    }
+
+}
 
 
 
@@ -278,7 +295,8 @@
     }
 
     .nav_manu.active ul li {
-        margin: 1.5rem 2rem;
+        /* margin: 1.5rem 2rem; */
+        margin: 1.5rem 50%;
         padding: 10px;
 
     }
@@ -298,7 +316,8 @@
         display: flex;
         color: rgb(245, 237, 237);
         flex-direction: column;
-        margin: 7px 6rem 8px 4.5rem;
+        /* margin: 7px 3rem 8px 4.5rem; */
+        margin: 0 45%;
         gap: 1rem;
     }
 
@@ -312,7 +331,8 @@
         color: rgb(245, 237, 237);
         flex-direction: column;
         padding: 1rem;
-        margin: 0 9rem -30px 10rem;
+        /* margin: 0 9rem -30px 10rem; */
+        margin: 0.5rem 35%;
         gap: 1rem;
 
     }
@@ -338,6 +358,48 @@
 
     .hidden {
         display: none;
+    }
+
+
+}
+
+
+
+@media screen and (max-width: 390px) {
+    .menu_toggle {
+
+        width: 50px;
+        height: 50px;
+        margin-top: 5px;
+
+
+    }
+
+    .menu_toggle>.menu {
+        font-size: 1.5rem;
+        padding: 5px 5px;
+
+    }
+
+    .nav_searchBar>.input {
+
+        width: 81px;
+        padding-left: 17px;
+
+    }
+
+    .nav_searchBar>.button {
+        padding: 1px;
+
+    }
+
+    .Add_Card.active {
+        margin: 0 6rem -30px 10rem;
+
+    }
+
+    .login.active {
+        margin: 0.5rem 35%;
     }
 
 

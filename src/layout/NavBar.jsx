@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { Link, useNavigate } from "react-router";
 import { BsCart4, BsSearch } from "react-icons/bs";
 import { FaTimes, FaUserAlt } from "react-icons/fa";
-import Aysha from "../assets/Aysha.png";
+import Logo from "../assets/img/Logo.png";
 import { GiHamburgerMenu } from "react-icons/gi";
 
 import "./NavBar.css";
@@ -36,7 +36,7 @@ const NavBar = ({ onSearch }) => {
         <nav className={`navbar ${menuToggle ? "active " : ""}`}>
           <div className='nav_header'>
             <Link to='/' className='nav_title'>
-              <img src={Aysha} alt='' className='logo' />
+              <img src={Logo} alt='' className='logo' />
               {/* <RxModulzLogo  /> */}
               <h1>E_Shop</h1>
             </Link>
@@ -78,6 +78,7 @@ const NavBar = ({ onSearch }) => {
                     placeholder='Search_Prodact'
                     value={searchBar}
                     onChange={(e) => setSearchBar(e.target.value)}
+                    className='input'
                   />
                   <button className='button' type='submit'>
                     Search
