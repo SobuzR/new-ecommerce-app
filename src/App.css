@@ -110,19 +110,34 @@ button {
     width: 200px;
 }
 
+/* .cad {
+    position: relative;
+} */
+
+/* .add_button {
+    position: absolute;
+    left: 40%;
+    top: 100%;
+} */
+
 .Add_To_button {
     position: absolute;
-    bottom: 2px;
-    left: 6rem;
-    padding: 8px 15px;
+    bottom: 15px;
+    left: 40%;
+    padding: 8px 5px;
     margin-bottom: 2px;
     margin: 7px 0;
+    padding: 8px 5px;
+    margin-top: 10px;
+    margin-bottom: -5px;
+    justify-content: center;
     color: #f4f4f4;
     background-color: green;
     border-radius: 10px;
     border: none;
     transition: 0.5s;
 }
+
 
 .Add_To_button:hover {
 
@@ -583,9 +598,9 @@ button {
 
     }
 
-    .Add_To_button {
+    /* .Add_To_button {
         left: 10rem;
-    }
+    } */
 }
 
 @media (max-width: 480px) {

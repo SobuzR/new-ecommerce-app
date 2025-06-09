@@ -27,12 +27,14 @@ const Prodact = ({ prodact }) => {
           {rating}
         </p>
 
-        <button
-          className='Add_To_button'
-          onClick={() => handelAddToCard(prodact)}
-        >
-          Add to cad
-        </button>
+        <div className='add_button'>
+          <button
+            className='Add_To_button'
+            onClick={() => handelAddToCard(prodact)}
+          >
+            Add to cad
+          </button>
+        </div>
       </div>
     </Link>
   );
