@@ -139,7 +139,8 @@ nav {
 
 .login>.Link {
     text-decoration: none;
-    color: beige;
+    color: wheat;
+    padding: 0 5px;
 }
 
 

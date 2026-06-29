@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import "../Components/style/Navbar_1.css";
 import { Link, useNavigate } from "react-router";
 import Logo from "../assets/img/Logo.png";
@@ -18,6 +18,8 @@ const NavBar_1 = ({ onSearch }) => {
     onSearch(searchBar);
     navigate("./");
   };
+  useEffect(() => {}, [onSearch]);
+
   const handelUserProfile = () => {
     navigate("/dashboart/user/profile");
   };

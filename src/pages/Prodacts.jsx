@@ -28,8 +28,6 @@ const Prodacts = ({ searchTerm }) => {
     setUrl(newUrl);
   }, [carenPages, sortCriteria]);
 
-  
-
   const [totalPages, setTotalPages] = useState(0);
   const { data, error, loding } = DataFatch(url);
   const [filteredData, setFilteredData] = useState([]);
@@ -55,6 +53,7 @@ const Prodacts = ({ searchTerm }) => {
       }
     }
   }, [searchTerm, products]);
+  console.log(searchTerm);
 
   // console.log(totalPages);
 
